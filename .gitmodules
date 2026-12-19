@@ -8,6 +8,9 @@
 [submodule "malvinas"]
 	path = malvinas
 	url = https://github.com/jcrodriguez1989/malvinas
+[submodule "plotsizing"]
+	path = plotsizing
+	url = https://github.com/jcrodriguez1989/plotsizing
 [submodule "rco"]
 	path = rco
 	url = https://github.com/jcrodriguez1989/rco
